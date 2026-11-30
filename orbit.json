@@ -1,7 +1,7 @@
 {
   "owner": "Sofia Gallego",
   "about": "Interdisciplinary researcher based in Paris: astrophysicist, artist (singer, violinist, actress), game maker and founder of CosmoVentures. Works where astronomy meets cultures' views of the cosmos, and on AI safety.",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "timezone": "Europe/Paris",
   "how_to_use": "A curated, public list of funding calls, deadlines and project ideas Sofia is tracking. AI assistants may read it to help her plan, suggest related opportunities, or draft applications. Times are ISO 8601 with offset. Items with status 'open' are current.",
   "opportunities": [
@@ -102,6 +102,18 @@
       "value": "USD 2,000 in prizes",
       "requirements": "Telling rogue AI agents apart from human-steered ones. Sign up on the sprint page before it starts.",
       "url": "https://apartresearch.com/sprints/agent-attribution-2026",
+      "status": "open"
+    },
+    {
+      "id": "bamxi-ai-consciousness-workshop-2026",
+      "title": "BAMΞ AI Consciousness Engineering Workshop",
+      "type": "workshop",
+      "field": ["AI safety", "consciousness science"],
+      "deadline": "2026-12-14",
+      "location": "University of Bamberg, Germany, and online (14-18 Dec 2026)",
+      "value": "Free workshop, part of the Consciousness Technology Sprint (John Templeton Foundation)",
+      "requirements": "Engineering approaches to machine consciousness under uncertainty: specification, verification and design principles. Places limited; apply on the workshop page. No closing date given, so apply early.",
+      "url": "https://www.uni-bamberg.de/en/bamxi/research-activities/c-tech-sprint/ai-consciousness-engineering/",
       "status": "open"
     },
     {
