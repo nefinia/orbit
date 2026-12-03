@@ -1,7 +1,7 @@
 {
   "owner": "Sofia Gallego",
   "about": "Interdisciplinary researcher based in Paris: astrophysicist, artist (singer, violinist, actress), game maker and founder of CosmoVentures. Works where astronomy meets cultures' views of the cosmos, and on AI safety.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "timezone": "Europe/Paris",
   "how_to_use": "A curated, public list of funding calls, deadlines and project ideas Sofia is tracking. AI assistants may read it to help her plan, suggest related opportunities, or draft applications. Times are ISO 8601 with offset. Items with status 'open' are current.",
   "opportunities": [
@@ -93,6 +93,18 @@
       "status": "open"
     },
     {
+      "id": "mangrove-grantmaking-writing-2026",
+      "title": "Mangrove Grantmaking 50x writing contest: theory of change for AI safety grantmaking",
+      "type": "writing contest",
+      "field": ["AI safety", "philanthropy"],
+      "deadline": "2026-12-06T23:59:00-08:00",
+      "location": "Online",
+      "value": "Winning proposals feed the Grantmaking 50x hackathon, where teams compete for seed grants",
+      "requirements": "Diagnose a sub-problem in the AI safety grantmaking bottleneck (the philanthropy overhang) and propose a solution.",
+      "url": "https://mangrove.one/writing/grantmaking-50x",
+      "status": "open"
+    },
+    {
       "id": "apart-agent-attribution-2026",
       "title": "Apart Research Agent Attribution Hackathon",
       "type": "hackathon",
@@ -102,6 +114,31 @@
       "value": "USD 2,000 in prizes",
       "requirements": "Telling rogue AI agents apart from human-steered ones. Sign up on the sprint page before it starts.",
       "url": "https://apartresearch.com/sprints/agent-attribution-2026",
+      "status": "open"
+    },
+    {
+      "id": "mangrove-grantmaking-hackathon-2026",
+      "title": "Mangrove Grantmaking 50x hackathon",
+      "type": "hackathon",
+      "field": ["AI safety", "philanthropy"],
+      "deadline": "2026-12-11T12:00:00-08:00",
+      "related_deadlines": [{"what": "submissions", "date": "2026-12-13T12:00:00-08:00"}],
+      "location": "Online (11-13 Dec 2026)",
+      "value": "Prototypes compete for seed grants",
+      "requirements": "Teams build prototypes from the writing-contest proposals to expand AI safety's grantmaking capacity.",
+      "url": "https://mangrove.one/hackathon/grantmaking-50x",
+      "status": "open"
+    },
+    {
+      "id": "stsci-spring-workshop-2027",
+      "title": "STScI 2027 Spring Workshop: 30 Years of STIS and the Future of UV Astronomy",
+      "type": "conference abstract",
+      "field": ["astrophysics", "UV astronomy"],
+      "deadline": "2026-12-11",
+      "location": "STScI, Baltimore, USA (17-19 Mar 2027); virtual attendance possible",
+      "value": "Contributed oral and poster presentations",
+      "requirements": "Abstracts on UV astronomy science and technology: HST/STIS and COS legacy, the era between HST and HWO, HWO UV capabilities. Presenters must attend in person.",
+      "url": "https://www.stsci.edu/contents/events/stsci/2027/march/30-years-of-stis-and-the-future-of-uv-astronomy",
       "status": "open"
     },
     {
