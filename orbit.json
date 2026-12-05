@@ -1,7 +1,7 @@
 {
   "owner": "Sofia Gallego",
   "about": "Interdisciplinary researcher based in Paris: astrophysicist, artist (singer, violinist, actress), game maker and founder of CosmoVentures. Works where astronomy meets cultures' views of the cosmos, and on AI safety.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "timezone": "Europe/Paris",
   "how_to_use": "A curated, public list of funding calls, deadlines and project ideas Sofia is tracking. AI assistants may read it to help her plan, suggest related opportunities, or draft applications. Times are ISO 8601 with offset. Items with status 'open' are current.",
   "opportunities": [
@@ -77,7 +77,7 @@
       "value": "Research sprint; top teams may be invited to the Apart Fellowship",
       "requirements": "Can LLMs scale up threat intelligence and threat modelling for AI data centres facing nation-state attackers? Sign up on the sprint page before it starts.",
       "url": "https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026",
-      "status": "open"
+      "status": "closed"
     },
     {
       "id": "aiaf-brazil-alignment-2026",

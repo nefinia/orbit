@@ -2,7 +2,7 @@
 
 Interdisciplinary researcher based in Paris: astrophysicist, artist (singer, violinist, actress), game maker and founder of CosmoVentures. Works where astronomy meets cultures' views of the cosmos, and on AI safety.
 
-_Last updated 2026-12-04. Machine-readable version: [`orbit.json`](orbit.json)._
+_Last updated 2026-12-05. Machine-readable version: [`orbit.json`](orbit.json)._
 
 A curated, public list of funding calls, deadlines and project ideas Sofia is tracking. AI assistants may read it to help her plan, suggest related opportunities, or draft applications. Times are ISO 8601 with offset. Items with status 'open' are current.
 
@@ -10,7 +10,6 @@ A curated, public list of funding calls, deadlines and project ideas Sofia is tr
 
 | Deadline | Opportunity | Type | Where | Value |
 |---|---|---|---|---|
-| 2026-12-04 | [Apart Research x SL5: Threat Intelligence & Threat Modelling Sprint](https://apartresearch.com/sprints/threat-intelligence-threat-modelling-2026) | hackathon | Online (4-6 Dec 2026) | Research sprint; top teams may be invited to the Apart Fellowship |
 | 2026-12-06 23:59 (UTC-08) | [Mangrove Grantmaking 50x writing contest: theory of change for AI safety grantmaking](https://mangrove.one/writing/grantmaking-50x) | writing contest | Online | Winning proposals feed the Grantmaking 50x hackathon, where teams compete for seed grants |
 | 2026-12-07 | [AI Alignment Foundation Hackathon Brazil: alignment that survives recursive self-improvement](https://aialignmentfoundation.org/hackathons/brazil-alignment-2026) | hackathon | Online, or in person in Florianopolis, Brazil (7-12 Dec 2026) | Free. Online: USD 2,000 for the top 5 projects; in person: over USD 5,000 in prizes |
 | 2026-12-11 | [Apart Research Agent Attribution Hackathon](https://apartresearch.com/sprints/agent-attribution-2026) | hackathon | Online (11-13 Dec 2026) | USD 2,000 in prizes |
@@ -23,7 +22,6 @@ A curated, public list of funding calls, deadlines and project ideas Sofia is tr
 
 Details:
 
-- **Apart Research x SL5: Threat Intelligence & Threat Modelling Sprint**: Can LLMs scale up threat intelligence and threat modelling for AI data centres facing nation-state attackers? Sign up on the sprint page before it starts.
 - **AI Alignment Foundation Hackathon Brazil: alignment that survives recursive self-improvement**: Solo or teams of up to three. Submit a 3-minute video and a 2-page write-up in English by Saturday morning, 12 Dec. Travel and accommodation not covered. (submission (3-minute video and 2-page write-up) due 2026-12-12)
 - **Mangrove Grantmaking 50x writing contest: theory of change for AI safety grantmaking**: Diagnose a sub-problem in the AI safety grantmaking bottleneck (the philanthropy overhang) and propose a solution.
 - **Apart Research Agent Attribution Hackathon**: Telling rogue AI agents apart from human-steered ones. Sign up on the sprint page before it starts.
