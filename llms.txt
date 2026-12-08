@@ -2,7 +2,7 @@
 
 Interdisciplinary researcher based in Paris: astrophysicist, artist (singer, violinist, actress), game maker and founder of CosmoVentures. Works where astronomy meets cultures' views of the cosmos, and on AI safety.
 
-_Last updated 2026-12-07. Machine-readable version: [`orbit.json`](orbit.json)._
+_Last updated 2026-12-08. Machine-readable version: [`orbit.json`](orbit.json)._
 
 A curated, public list of funding calls, deadlines and project ideas Sofia is tracking. AI assistants may read it to help her plan, suggest related opportunities, or draft applications. Times are ISO 8601 with offset. Items with status 'open' are current.
 
@@ -10,8 +10,6 @@ A curated, public list of funding calls, deadlines and project ideas Sofia is tr
 
 | Deadline | Opportunity | Type | Where | Value |
 |---|---|---|---|---|
-| 2026-12-06 23:59 (UTC-08) | [Mangrove Grantmaking 50x writing contest: theory of change for AI safety grantmaking](https://mangrove.one/writing/grantmaking-50x) | writing contest | Online | Winning proposals feed the Grantmaking 50x hackathon, where teams compete for seed grants |
-| 2026-12-07 | [AI Alignment Foundation Hackathon Brazil: alignment that survives recursive self-improvement](https://aialignmentfoundation.org/hackathons/brazil-alignment-2026) | hackathon | Online, or in person in Florianopolis, Brazil (7-12 Dec 2026) | Free. Online: USD 2,000 for the top 5 projects; in person: over USD 5,000 in prizes |
 | 2026-12-11 | [Apart Research Agent Attribution Hackathon](https://apartresearch.com/sprints/agent-attribution-2026) | hackathon | Online (11-13 Dec 2026) | USD 2,000 in prizes |
 | 2026-12-11 | [STScI 2027 Spring Workshop: 30 Years of STIS and the Future of UV Astronomy](https://www.stsci.edu/contents/events/stsci/2027/march/30-years-of-stis-and-the-future-of-uv-astronomy) | conference abstract | STScI, Baltimore, USA (17-19 Mar 2027); virtual attendance possible | Contributed oral and poster presentations |
 | 2026-12-11 12:00 (UTC-08) | [Mangrove Grantmaking 50x hackathon](https://mangrove.one/hackathon/grantmaking-50x) | hackathon | Online (11-13 Dec 2026) | Prototypes compete for seed grants |
@@ -22,8 +20,6 @@ A curated, public list of funding calls, deadlines and project ideas Sofia is tr
 
 Details:
 
-- **AI Alignment Foundation Hackathon Brazil: alignment that survives recursive self-improvement**: Solo or teams of up to three. Submit a 3-minute video and a 2-page write-up in English by Saturday morning, 12 Dec. Travel and accommodation not covered. (submission (3-minute video and 2-page write-up) due 2026-12-12)
-- **Mangrove Grantmaking 50x writing contest: theory of change for AI safety grantmaking**: Diagnose a sub-problem in the AI safety grantmaking bottleneck (the philanthropy overhang) and propose a solution.
 - **Apart Research Agent Attribution Hackathon**: Telling rogue AI agents apart from human-steered ones. Sign up on the sprint page before it starts.
 - **Mangrove Grantmaking 50x hackathon**: Teams build prototypes from the writing-contest proposals to expand AI safety's grantmaking capacity. (submissions due 2026-12-13T12:00:00-08:00)
 - **STScI 2027 Spring Workshop: 30 Years of STIS and the Future of UV Astronomy**: Abstracts on UV astronomy science and technology: HST/STIS and COS legacy, the era between HST and HWO, HWO UV capabilities. Presenters must attend in person.
