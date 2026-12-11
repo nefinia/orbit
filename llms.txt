@@ -2,7 +2,7 @@
 
 Interdisciplinary researcher based in Paris: astrophysicist, artist (singer, violinist, actress), game maker and founder of CosmoVentures. Works where astronomy meets cultures' views of the cosmos, and on AI safety.
 
-_Last updated 2026-12-10. Machine-readable version: [`orbit.json`](orbit.json)._
+_Last updated 2026-12-11. Machine-readable version: [`orbit.json`](orbit.json)._
 
 A curated, public list of funding calls, deadlines and project ideas Sofia is tracking. AI assistants may read it to help her plan, suggest related opportunities, or draft applications. Times are ISO 8601 with offset. Items with status 'open' are current.
 
@@ -17,6 +17,7 @@ A curated, public list of funding calls, deadlines and project ideas Sofia is tr
 | 2026-12-16 12:00 (UTC+01) | [ESO Fast Track Channel call 117B](https://www.eso.org/sci/observing/phase1/fast-track-channel.html) | telescope time | ESO VLT / VLTI (observations 1 Mar - 30 Apr 2027) | Up to 30 hours of VLT or VLTI time per proposal |
 | 2026-12-31 | [NASA ASTRA X-ray Strategic Mission concept study: STDT self-nominations](https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/astra-initiative-x-ray-mission-concept-study/) | call for team members | NASA (community-led study team) | Membership of the Science and Technology Definition Team shaping a future X-ray strategic mission |
 | 2027-02-24 17:00 (UTC-08) | [Nancy Grace Roman Space Telescope Cycle 2 Call for Proposals](https://roman-docs.ipac.caltech.edu/roman-proposals-home/cycle-2-call-for-proposals) | research funding | Online (RTPS) | Funding and compute support for science with Roman WFI data |
+| 2027-03-05 | [Roman at the Summit: 2027 Roman Science Conference (STScI)](https://www.stsci.edu/events/roman-at-the-summit) | conference abstract | Telluride, Colorado, USA (20-24 Sep 2027); hybrid | Contributed talks and posters |
 
 Details:
 
@@ -27,6 +28,7 @@ Details:
 - **ESO Fast Track Channel call 117B**: VLT or VLTI Normal programmes only, Service Mode, no GTO. No resubmission of proposals rejected in P117. Submit via the p1 tool, cycle FTC 117B.
 - **NASA ASTRA X-ray Strategic Mission concept study: STDT self-nominations**: Self-nomination. The team will trace science goals to mission architecture and write a final report. How to apply is in the Dear Colleague Letter linked on the study page.
 - **Nancy Grace Roman Space Telescope Cycle 2 Call for Proposals**: Archival analysis, theory, laboratory astrophysics or ancillary data with direct relevance to Roman WFI science. No new observations in Cycle 2. Submit via the Roman Telescope Proposal System.
+- **Roman at the Summit: 2027 Roman Science Conference (STScI)**: Abstracts on Roman science at scale: galaxy evolution, AGN, IGM/ISM, exoplanets, dark energy, time domain, ML/AI techniques. In-person attendance strongly encouraged for speakers. (abstract submission opens due 2027-01-19)
 
 ## Projects and ideas
 
